@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Александр Барковский - Аналитик</title>
+    <style>
+        :root {
+            --primary-color: #d32f2f;
+            --secondary-color: #f5f5f5;
+            --dark-gray: #424242;
+            --light-gray: #e0e0e0;
+            --text-color: #212121;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--primary-color);
+        }
+        
+        .header-info h1 {
+            font-size: 32px;
+            margin-bottom: 5px;
+            color: var(--dark-gray);
+        }
+        
+        .header-info h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 22px;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .skill-tag {
+            background-color: var(--light-gray);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        .experience-item {
+            margin-bottom: 15px;
+            border: 1px solid var(--light-gray);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .experience-header {
+            background-color: var(--light-gray);
+            padding: 12px 15px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .experience-header:hover {
+            background-color: #d6d6d6;
+        }
+        
+        .company-name {
+            font-weight: bold;
+            color: var(--dark-gray);
+        }
+        
+        .position {
+            color: var(--primary-color);
+        }
+        
+        .period {
+            font-size: 14px;
+            color: var(--dark-gray);
+        }
+        
+        .experience-details {
+            padding: 15px;
+            background-color: white;
+            display: none;
+        }
+        
+        .experience-details ul {
+            padding-left: 20px;
+        }
+        
+        .experience-details li {
+            margin-bottom: 8px;
+        }
+        
+        .key-achievement {
+            background-color: #ffebee;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 3px solid var(--primary-color);
+        }
+        
+        .education-item {
+            margin-bottom: 15px;
+        }
+        
+        .education-item p {
+            margin-bottom: 5px;
+        }
+        
+        .about-me {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .experience-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .period {
+                margin-top: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-info">
+                <h1>Александр Барковский</h1>
+                <h2>Аналитик / Бизнес-аналитик / Методолог</h2>
+                <p>Мужчина, 28 лет, Москва</p>
+                <div class="contact-info">
+                    <div class="contact-item">+7 (915) 7516090</div>
+                    <div class="contact-item">mralexbarkovsky@rambler.ru</div>
+                </div>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h3 class="section-title">Обо мне</h3>
+            <div class="about-me">
+                <p>Аналитик и менеджер проектов с 6-летним опытом. Специализируюсь на комплексном анализе данных, разработке методологий и внедрении аналитических инструментов. Эксперт в области финансового анализа, бюджетного планирования и управления проектами.</p>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h3 class="section-title">Опыт работы</h3>
+            <div class="experience-list">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="company-name">Федеральный центр Беспилотных Авиационных Систем</div>
+                            <div class="position">Аналитик</div>
+                        </div>
+                        <div class="period">Август 2025 — настоящее время</div>
+                    </div>
+                    <div class="experience-details">
+                        <ul>
+                            <li>Курирование проектов по внедрению и масштабированию БАС</li>
+                            <li>Анализ зарубежных рынков и выделение перспективных стран для экспорта</li>
+                            <li>Разработка технических заданий и методологий</li>
+                            <li>Создание экосистемы аналитических инструментов</li>
+                        </ul>
+                        <div class="key-achievement">
+                            <strong>Ключевой результат:</strong> Создал с нуля экосистему аналитических инструментов: базу данных, базу мер поддержки, Telegram-бота. Разработал ТЗ и UI/UX для корпоративного сайта и лендинга.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="company-name">Минфин России</div>
+                            <div class="position">Методолог</div>
+                        </div>
+                        <div class="period">Декабрь 2023 — Август 2025</div>
+                    </div>
+                    <div class="experience-details">
+                        <ul>
+                            <li>Участие в разработке нормативно-правовых актов</li>
+                            <li>Формирование расчетов бюджета и моделей бюджетных ассигнований</li>
+                            <li>Определение объемов финансирования мобилизационных мероприятий</li>
+                            <li>Анализ бюджетной документации и методологическая поддержка</li>
+                        </ul>
+                        <div class="key-achievement">
+                            <strong>Ключевой результат:</strong> Разработал методологию специальных расходов для мобилизационной подготовки, осуществлял расчет необходимых объемов финансирования и контролировал исполнение законодательства.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="company-name">Министерство сельского хозяйства РФ</div>
+                            <div class="position">Аналитик</div>
+                        </div>
+                        <div class="period">Июнь 2023 — Сентябрь 2023</div>
+                    </div>
+                    <div class="experience-details">
+                        <ul>
+                            <li>Комплексный анализ федерального проекта «Стимулирование развития виноградарства и виноделия»</li>
+                            <li>Мониторинг исполнения целевых индикаторов</li>
+                            <li>Разработка автоматизированной системы мониторинга показателей</li>
+                            <li>Подготовка аналитических отчетов для Правительства РФ</li>
+                        </ul>
+                        <div class="key-achievement">
+                            <strong>Ключевой результат:</strong> Добился увеличения финансирования проекта за счет обоснования дополнительных бюджетных ассигнований. Разработал и внедрил автоматизированную систему мониторинга показателей, сократив время на сбор и обработку данных на 40%.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="company-name">Межрегиональная Инспекция ФНС</div>
+                            <div class="position">Специалист 1 разряда</div>
+                        </div>
+                        <div class="period">Июль 2020 — Июнь 2023</div>
+                    </div>
+                    <div class="experience-details">
+                        <ul>
+                            <li>Контроль за проведением камеральных налоговых проверок</li>
+                            <li>Анализ налоговых деклараций и документов</li>
+                            <li>Согласование актов/решений по налоговым проверкам</li>
+                            <li>Анализ контрагентов и крупнейших налогоплательщиков</li>
+                        </ul>
+                        <div class="key-achievement">
+                            <strong>Ключевой результат:</strong> Согласовал более 2000 актов/решений по налоговым проверкам, провел анализ более 1000 контрагентов и 100 крупнейших налогоплательщиков.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h3 class="section-title">Образование</h3>
+            <div class="education-item">
+                <p><strong>Владимирский государственный университет им. А.Г. и Н.Г. Столетовых</strong></p>
+                <p>Бакалавр экономики, 2023</p>
+            </div>
+            <div class="education-item">
+                <p><strong>АПГК</strong></p>
+                <p>Специалист по земельно-имущественным отношениям, 2016</p>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h3 class="section-title">Ключевые навыки</h3>
+            <div class="skills-container">
+                <div class="skill-tag">Аналитическое мышление</div>
+                <div class="skill-tag">Финансовый анализ</div>
+                <div class="skill-tag">Бюджетирование</div>
+                <div class="skill-tag">Работа с большими данными</div>
+                <div class="skill-tag">MS Office</div>
+                <div class="skill-tag">SQL</div>
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">Проектное управление</div>
+                <div class="skill-tag">Визуализация данных</div>
+                <div class="skill-tag">Разработка методологий</div>
+                <div class="skill-tag">Анализ рынков</div>
+                <div class="skill-tag">Создание ТЗ</div>
+                <div class="skill-tag">Нормативная экспертиза</div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Раскрывающиеся списки опыта работы
+        document.querySelectorAll('.experience-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const details = header.nextElementSibling;
+                details.style.display = details.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+</body>
+</html>
